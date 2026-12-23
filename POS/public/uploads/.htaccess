@@ -1,0 +1,8 @@
+# Product photos (public, random names). Never execute scripts here.
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+<FilesMatch "\.(php|phtml|phar|pl|py|cgi|sh|html?|svg|js)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes

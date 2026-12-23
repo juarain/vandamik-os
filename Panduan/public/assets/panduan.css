@@ -1,0 +1,54 @@
+/* Van Damik Panduan — only what shared/app.css does not have. Big letters and pictures: the readers are in a hurry. */
+.topics { display: grid; gap: 10px; }
+@media (min-width: 760px) { .topics { grid-template-columns: 1fr 1fr; } }
+.topic { display: flex; align-items: center; gap: 12px; min-height: 76px; padding: 12px 14px; color: inherit; text-decoration: none; }
+.topic:hover { text-decoration: none; background: var(--surface-2); }
+.topic .ic { width: 46px; height: 46px; border-radius: 12px; background: var(--brand-50); color: var(--brand-700); display: flex; align-items: center; justify-content: center; flex: none; }
+.topic .ic .icon { width: 24px; height: 24px; }
+.topic b { display: block; font-size: 16px; }
+.topic small { color: var(--ink-muted); font-size: 13px; }
+.topic .left { flex: none; text-align: center; font-weight: 800; font-size: 18px; line-height: 1.1; color: var(--brand-700); }
+.topic .left em { display: block; font: 600 11px/1.2 var(--font); color: var(--ink-subtle); }
+.icon.done { color: var(--success); width: 26px; height: 26px; flex: none; }
+.mark { width: 34px; height: 34px; border-radius: 10px; background: var(--surface-2); color: var(--ink-subtle); display: flex; align-items: center; justify-content: center; flex: none; }
+.mark.ok { background: var(--success-50); color: var(--success); }
+a.plain { color: inherit; text-decoration: none; }
+
+.reader { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+.reader h1 { font-size: 19px; }
+.dots { display: flex; gap: 4px; }
+.dots i { flex: 1; height: 5px; border-radius: 9px; background: var(--line-strong); }
+.dots .past { background: var(--brand-200); }
+.dots .now { background: var(--brand-600); }
+.step { display: grid; gap: 12px; }
+.count { color: var(--brand-700); font-size: 14px; }
+.step-text { font-size: 19px; line-height: 1.45; font-weight: 650; margin-top: 6px; overflow-wrap: anywhere; white-space: pre-line; }
+.step-text.small { font-size: 16px; margin: 0; }
+.tip { margin-top: 8px; padding: 10px 12px; border-radius: 10px; background: var(--warning-50); color: #6b3d05; font-size: 14.5px; }
+.pic { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: center; cursor: zoom-in; }
+.pic .zoom { position: absolute; right: 10px; bottom: 16px; display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 999px; background: rgb(20 24 30 / .78); color: #fff; font-size: 12.5px; font-weight: 650; }
+.pic .zoom.up { top: 10px; bottom: auto; }
+/* Phone: the picture fills the rest of the screen and shows the part with the button to press (--focus). */
+@media (max-width: 859px) {
+  .reader.fit { min-height: calc(100dvh - 68px - var(--nav-h) - var(--safe-b)); margin-bottom: -20px; }
+  .reader.fit .step { flex: 1; display: flex; flex-direction: column; }
+  .reader.fit .sticky-foot { margin-top: 4px; }
+  .pic.shot { flex: 1 1 270px; min-height: 270px; max-width: 400px; margin: 0 auto; border-radius: 16px; border: 1px solid var(--line-strong); box-shadow: var(--shadow-card); overflow: hidden; background: #fff; }
+  .pic.shot .step-photo { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; margin: 0; border: 0; border-radius: 0; box-shadow: none; object-fit: cover; object-position: 50% var(--focus, 0%); }
+}
+.step-photo { display: block; margin: 0 auto 6px; max-width: 100%; max-height: 62vh; width: auto; border-radius: 16px; border: 1px solid var(--line-strong); box-shadow: var(--shadow-card); background: #fff; cursor: zoom-in; }
+.step-photo.skeleton { width: 240px; height: 400px; }
+.speak { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); font-weight: 650; font-size: 13.5px; cursor: pointer; }
+.speak.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.finish { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; padding: 26px 18px; }
+.finish > svg { color: var(--success); }
+.sticky-foot.two { display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px; }
+.step-all { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; }
+.step-all .no { width: 30px; height: 30px; border-radius: 50%; background: var(--brand-600); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.step-all .step-photo { margin: 4px 0 0; max-height: 420px; }
+@media (min-width: 860px) {
+  .step { grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 28px; }
+  .step-text { font-size: 22px; }
+}
+.step-pic .mini { max-height: 180px; border-radius: 10px; border: 1px solid var(--line-strong); margin-bottom: 8px; }
+.step-edit.bad { border-color: var(--danger); }

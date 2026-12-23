@@ -1,0 +1,110 @@
+/*
+ * Van Damik Cashflow — additions on top of the shared module design system (app.css).
+ * Chart colours: categorical slots validated for colour-vision deficiency
+ * (blue = uang masuk, orange = uang keluar, aqua line = net). Text never uses series colours.
+ */
+:root {
+  --series-in: #2a78d6;
+  --series-out: #eb6834;
+  --series-net: #1baf7a;
+  --money-in: #15803d;
+  --money-out: #c81e1e;
+}
+
+/* ---- money */
+.money { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 750; }
+.money.in { color: var(--money-in); }
+.money.out { color: var(--money-out); }
+.money.muted { color: var(--ink-subtle); font-weight: 600; }
+.strike { text-decoration: line-through; text-decoration-thickness: 1.5px; }
+
+/* ---- KPI cards */
+.kpis { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.kpis .kpi:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (min-width: 900px) { .kpis { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); } .kpis .kpi:last-child:nth-child(odd) { grid-column: auto; } }
+.kpi { padding: 12px 13px; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.kpi .label { display: flex; align-items: center; gap: 6px; color: var(--ink-muted); font-size: 12.5px; font-weight: 650; }
+.kpi .label .dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+.kpi .value { font-size: 19px; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.2; overflow-wrap: anywhere; }
+.kpi .note { color: var(--ink-subtle); font-size: 12px; overflow-wrap: anywhere; }
+.kpi.hero { background: var(--ink); border-color: var(--ink); color: #fff; }
+.kpi.hero .label, .kpi.hero .note { color: rgb(255 255 255 / .72); }
+@media (min-width: 420px) { .kpi .value { font-size: 21px; } }
+.kpi .value.big { font-size: 28px; letter-spacing: -.01em; }
+
+/* ---- period filter */
+.period { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.period .dates { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+@media (min-width: 720px) { .period { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); align-items: center; } }
+.period-label { color: var(--ink-muted); font-size: 13px; }
+
+/* ---- chart */
+.chart-wrap { position: relative; width: 100%; }
+.chart-wrap svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart-wrap .grid line { stroke: var(--line); stroke-width: 1; }
+.chart-wrap .zero { stroke: var(--line-strong); stroke-width: 1; }
+.chart-wrap .axis text { fill: var(--ink-subtle); font-size: 11px; font-variant-numeric: tabular-nums; }
+.chart-wrap .bar-in { fill: var(--series-in); }
+.chart-wrap .bar-out { fill: var(--series-out); }
+.chart-wrap .net-line { fill: none; stroke: var(--series-net); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.chart-wrap .net-dot { fill: var(--series-net); stroke: var(--surface); stroke-width: 2; }
+.chart-wrap .hit { fill: transparent; cursor: crosshair; }
+.chart-wrap .hover-band { fill: var(--surface-2); }
+.chart-tip { position: absolute; top: 4px; z-index: 5; pointer-events: none; background: var(--surface); border: 1px solid var(--line-strong); border-radius: 10px; box-shadow: var(--shadow-pop); padding: 8px 10px; font-size: 12.5px; min-width: 170px; max-width: 220px; }
+.chart-tip b { display: block; margin-bottom: 4px; }
+.chart-tip .r { display: flex; justify-content: space-between; gap: 12px; }
+.chart-tip .r span:last-child { font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--ink-muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.legend i.line { height: 3px; border-radius: 2px; width: 14px; }
+
+/* ---- breakdown bars (dari mana / untuk apa) */
+.breakdown { display: flex; flex-direction: column; gap: 9px; }
+.breakdown .b-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 10px; font-size: 13.5px; }
+.breakdown .b-name { overflow-wrap: anywhere; }
+.breakdown .b-track { grid-column: 1 / -1; height: 6px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
+.breakdown .b-fill { height: 100%; border-radius: 4px; }
+
+/* ---- ledger rows (phones: cards; desktop: table) */
+.ledger { list-style: none; margin: 0; padding: 0; }
+.ledger li + li { border-top: 1px solid var(--line); }
+.ledger .l-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 11px 14px; color: inherit; text-decoration: none; width: 100%; text-align: left; background: none; border: 0; cursor: pointer; font: inherit; }
+.ledger .l-row:hover { background: var(--surface-2); text-decoration: none; }
+.ledger .l-title { font-weight: 650; overflow-wrap: anywhere; flex: 1 1 100%; min-width: 0; }
+.ledger .l-meta { color: var(--ink-subtle); font-size: 12.5px; overflow-wrap: anywhere; flex: 1 1 100%; min-width: 0; order: 3; }
+.ledger .l-amt { text-align: left; order: 1; font-weight: 700; }
+.ledger .l-bal { text-align: left; order: 2; color: var(--ink-subtle); font-size: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ledger .tags { display: inline-flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; }
+.ledger-table { display: none; }
+@media (min-width: 1100px) {
+  .ledger.cards { display: none; }
+  .ledger-table { display: block; }
+}
+.ledger-table table { width: 100%; border-collapse: collapse; font-size: 13.5px; table-layout: fixed; }
+.ledger-table th { text-align: left; font-size: 12px; color: var(--ink-subtle); font-weight: 700; padding: 9px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.ledger-table td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
+.ledger-table tr { cursor: pointer; }
+.ledger-table tbody tr:hover { background: var(--surface-2); }
+.ledger-table .r { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ledger-table .sub { color: var(--ink-subtle); font-size: 12px; }
+
+/* ---- round icon tile */
+.ic { width: 36px; height: 36px; border-radius: 10px; background: var(--brand-50); color: var(--brand-800); display: flex; align-items: center; justify-content: center; flex: none; }
+.ic svg { width: 20px; height: 20px; }
+
+/* ---- type picker in the record sheet */
+.type-pick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.type-pick button { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 6px; min-height: 64px; border-radius: 12px; border: 1.5px solid var(--line-strong); background: var(--surface); font-weight: 700; font-size: 13px; color: var(--ink-muted); cursor: pointer; line-height: 1.15; text-align: center; }
+.type-pick button svg { width: 20px; height: 20px; }
+.type-pick button.on { border-color: var(--ink); color: var(--ink); background: var(--surface-2); }
+.type-pick button.on.in svg { color: var(--money-in); }
+.type-pick button.on.out svg { color: var(--money-out); }
+
+.progress { height: 8px; border-radius: 6px; background: var(--surface-2); overflow: hidden; }
+.progress > span { display: block; height: 100%; background: var(--success); border-radius: 6px; }
+.notice-list { margin: 0; padding-left: 18px; }
+.table-view { width: 100%; border-collapse: collapse; font-size: 13px; }
+.table-view th, .table-view td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.table-view th:first-child, .table-view td:first-child { text-align: left; }
+.table-scroll { overflow-x: auto; max-width: 100%; }

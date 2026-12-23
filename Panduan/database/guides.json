@@ -1,0 +1,1342 @@
+{
+ "guides": [
+  {
+   "audience": "all",
+   "key": "masuk-login",
+   "topic": "masuk",
+   "title": "Cara masuk (login)",
+   "summary": "Buka aplikasi Van Damik di HP",
+   "steps": [
+    {
+     "text": "Buka alamat Portal Van Damik di Chrome. Alamatnya diberikan oleh Owner.",
+     "tip": "Simpan alamat ini di HP supaya besok tinggal ketuk. Lihat panduan “Pasang ikon di layar HP”.",
+     "photo": "b:masuk-login-1",
+     "focus": 0
+    },
+    {
+     "text": "Tulis email Anda.",
+     "tip": null,
+     "photo": "b:masuk-login-2",
+     "focus": 50
+    },
+    {
+     "text": "Tulis password Anda.",
+     "tip": "Ketuk gambar mata untuk melihat password yang Anda tulis.",
+     "photo": "b:masuk-login-3",
+     "focus": 63
+    },
+    {
+     "text": "Tekan tombol Masuk.",
+     "tip": null,
+     "photo": "b:masuk-login-4",
+     "focus": 71
+    },
+    {
+     "text": "Anda sudah masuk. Ketuk aplikasi yang mau dibuka.",
+     "tip": "Hanya aplikasi yang boleh Anda pakai yang muncul di sini.",
+     "photo": "b:masuk-login-5",
+     "focus": 69
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "masuk-izin",
+   "topic": "masuk",
+   "title": "Izin kamera dan lokasi",
+   "summary": "HP bertanya “Izinkan?”",
+   "steps": [
+    {
+     "text": "Saat absen, HP bertanya apakah boleh memakai lokasi dan kamera. Pilih “Izinkan” atau “Saat menggunakan aplikasi”.",
+     "tip": null,
+     "photo": null
+    },
+    {
+     "text": "Kalau dulu terlanjur menekan “Blokir”: di Chrome, ketuk gambar kecil di sebelah kiri alamat web, di bagian atas layar.",
+     "tip": null,
+     "photo": null
+    },
+    {
+     "text": "Pilih “Izin”. Nyalakan “Lokasi” dan “Kamera”. Lalu muat ulang halaman.",
+     "tip": null,
+     "photo": null
+    },
+    {
+     "text": "Pastikan juga Lokasi (GPS) di HP menyala. Tarik layar dari atas ke bawah, lalu ketuk gambar Lokasi.",
+     "tip": null,
+     "photo": null
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "masuk-ikon",
+   "topic": "masuk",
+   "title": "Pasang ikon di layar HP",
+   "summary": "Supaya tinggal sekali ketuk",
+   "steps": [
+    {
+     "text": "Buka Portal Van Damik di Chrome (HP Android) atau Safari (iPhone).",
+     "tip": null,
+     "photo": null
+    },
+    {
+     "text": "Android: ketuk titik tiga ⋮ di kanan atas. Lalu pilih “Tambahkan ke layar utama”.",
+     "tip": null,
+     "photo": null
+    },
+    {
+     "text": "iPhone: ketuk tombol Bagikan (kotak dengan panah ke atas). Lalu pilih “Tambah ke Layar Utama”.",
+     "tip": null,
+     "photo": null
+    },
+    {
+     "text": "Tekan “Tambah”. Sekarang ada ikon Van Damik di layar HP Anda.",
+     "tip": "Tulisan di HP Anda bisa sedikit berbeda.",
+     "photo": null
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "masuk-password",
+   "topic": "masuk",
+   "title": "Ganti password",
+   "summary": "Supaya akun Anda aman",
+   "steps": [
+    {
+     "text": "Di Portal, ketuk lingkaran nama Anda di kanan atas.",
+     "tip": null,
+     "photo": "b:masuk-password-1",
+     "focus": 4
+    },
+    {
+     "text": "Ketuk “Profil Saya”.",
+     "tip": null,
+     "photo": "b:masuk-password-2",
+     "focus": 21
+    },
+    {
+     "text": "Ketuk “Ganti password”.",
+     "tip": null,
+     "photo": "b:masuk-password-3",
+     "focus": 47
+    },
+    {
+     "text": "Isi password lama, lalu password baru dua kali. Tekan “Simpan password”.",
+     "tip": "Jangan beri tahu password Anda kepada siapa pun.",
+     "photo": "b:masuk-password-4",
+     "focus": 96
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "masuk-lupa",
+   "topic": "masuk",
+   "title": "Lupa password",
+   "summary": "Password tidak ingat",
+   "steps": [
+    {
+     "text": "Ketuk “Lupa password?”.",
+     "tip": null,
+     "photo": "b:masuk-lupa-1",
+     "focus": 57
+    },
+    {
+     "text": "Ikuti petunjuk di layar ini.",
+     "tip": "Cara paling cepat: minta Owner membuatkan “link reset password”. Link itu dikirim lewat WhatsApp.",
+     "photo": "b:masuk-lupa-2",
+     "focus": 0
+    },
+    {
+     "text": "Buka link yang dikirim Owner, lalu tulis password baru dua kali. Tekan “Simpan password baru”.",
+     "tip": "Paling sedikit 8 huruf. Pakai beberapa kata yang mudah Anda ingat.",
+     "photo": null
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "masuk-foto",
+   "topic": "masuk",
+   "title": "Pasang foto profil",
+   "summary": "Foto Anda di aplikasi",
+   "steps": [
+    {
+     "text": "Buka “Profil Saya”, lalu ketuk “Pilih foto”.",
+     "tip": null,
+     "photo": "b:masuk-foto-1",
+     "focus": 27
+    },
+    {
+     "text": "Geser foto dengan satu jari. Cubit dengan dua jari untuk memperbesar.",
+     "tip": "Sama seperti memasang foto profil WhatsApp.",
+     "photo": "b:masuk-foto-2",
+     "focus": 70
+    },
+    {
+     "text": "Kalau sudah pas, tekan “Pakai foto”.",
+     "tip": null,
+     "photo": "b:masuk-foto-3",
+     "focus": 94
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "absen-masuk",
+   "topic": "absen",
+   "title": "Absen masuk",
+   "summary": "Dilakukan setiap mulai kerja",
+   "steps": [
+    {
+     "text": "Datang ke toko dulu. Buka aplikasi Karyawan, lalu tekan “Absen Masuk”.",
+     "tip": "Pakai HP atau tablet. Di komputer absen tidak bisa dibuka.",
+     "photo": "b:absen-masuk-1",
+     "focus": 43
+    },
+    {
+     "text": "Tunggu sampai muncul “Lokasi sesuai”. Lalu tekan “Ambil foto wajah”.",
+     "tip": null,
+     "photo": "b:absen-masuk-2",
+     "focus": 95
+    },
+    {
+     "text": "Lihat ke kamera. Tekan tombol bulat putih.",
+     "tip": "Kalau gelap, nyalakan flash dengan tombol di kanan atas.",
+     "photo": "b:absen-masuk-3",
+     "focus": 92
+    },
+    {
+     "text": "Foto sudah jelas? Tekan “Absen Masuk sekarang”. Kalau buram, tekan “Ulangi”.",
+     "tip": null,
+     "photo": "b:absen-masuk-4",
+     "focus": 94
+    },
+    {
+     "text": "Selesai. Jam masuk Anda tercatat. Langkah berikutnya muncul sendiri: “Buka Kasir”.",
+     "tip": "Urutannya selalu sama: absen masuk, buka kasir, lalu laporan buka toko.",
+     "photo": "b:absen-masuk-5",
+     "focus": 0
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "absen-gagal",
+   "topic": "absen",
+   "title": "Kalau tidak bisa absen",
+   "summary": "Di luar lokasi, atau belum waktunya",
+   "steps": [
+    {
+     "text": "Muncul “Anda di luar lokasi toko”? Artinya HP membaca Anda masih jauh dari toko.",
+     "tip": null,
+     "photo": "b:absen-gagal-1",
+     "focus": 70
+    },
+    {
+     "text": "Masuk ke area toko. Tunggu sebentar, lalu tekan “Coba lagi”.",
+     "tip": "Di dalam ruangan GPS kadang salah. Coba berdiri dekat pintu atau jendela.",
+     "photo": "b:absen-gagal-2",
+     "focus": 79
+    },
+    {
+     "text": "Muncul “belum waktunya”? Artinya jam kerja Anda belum mulai. Coba lagi paling cepat 1 jam sebelum jam kerja.",
+     "tip": null,
+     "photo": null
+    },
+    {
+     "text": "Muncul “Absensi hanya dapat diakses melalui HP atau tablet”? Buka aplikasi Karyawan dari HP Anda.",
+     "tip": "Sudah pakai HP? Matikan pilihan “Situs desktop” di menu browser, lalu buka lagi.",
+     "photo": null
+    },
+    {
+     "text": "Masih tidak bisa? Hubungi Owner atau Admin. Mereka bisa mencatat absen Anda.",
+     "tip": null,
+     "photo": null
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "absen-laporan-buka",
+   "topic": "absen",
+   "title": "Laporan buka toko",
+   "summary": "Isi setelah membuka kasir",
+   "steps": [
+    {
+     "text": "Kasir sudah dibuka? Kembali ke aplikasi Karyawan, lalu tekan “Isi laporan”.",
+     "tip": null,
+     "photo": "b:absen-laporan-buka-1",
+     "focus": 62
+    },
+    {
+     "text": "Kerjakan tugasnya. Kalau sudah, ketuk kotak centangnya.",
+     "tip": null,
+     "photo": "b:absen-laporan-buka-2",
+     "focus": 37
+    },
+    {
+     "text": "Ada tugas yang wajib difoto. Lihat dulu contoh foto yang benar.",
+     "tip": null,
+     "photo": "b:absen-laporan-buka-3",
+     "focus": 50
+    },
+    {
+     "text": "Tekan “Ambil foto”.",
+     "tip": null,
+     "photo": "b:absen-laporan-buka-4",
+     "focus": 50
+    },
+    {
+     "text": "Arahkan kamera supaya mirip contoh. Tekan tombol bulat putih, lalu “Pakai foto ini”.",
+     "tip": null,
+     "photo": "b:absen-laporan-buka-5",
+     "focus": 92
+    },
+    {
+     "text": "Foto terkirim sendiri. Anda bisa lanjut ke tugas berikutnya tanpa menunggu.",
+     "tip": "Tertulis “Gagal”? Periksa internet, lalu tekan “Coba lagi”. Jangan tutup halaman sebelum foto terkirim.",
+     "photo": "b:absen-laporan-buka-6",
+     "focus": 50
+    },
+    {
+     "text": "Semua sudah? Tekan “Kirim laporan”.",
+     "tip": "Isian tersimpan sendiri. Kalau HP mati, Anda bisa lanjut lagi nanti.",
+     "photo": "b:absen-laporan-buka-7",
+     "focus": 84
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "absen-tutup",
+   "topic": "absen",
+   "title": "Tutup toko dan absen pulang",
+   "summary": "Urutan sebelum pulang",
+   "steps": [
+    {
+     "text": "Urutannya: tutup kasir, laporan tutup toko, lalu absen pulang. Langkah yang harus dikerjakan berwarna merah muda.",
+     "tip": "Tertulis “Belum waktunya tutup toko”? Tunggu sampai jam yang tertulis di situ.",
+     "photo": "b:absen-tutup-1",
+     "focus": 0
+    },
+    {
+     "text": "Setelah kasir ditutup, tekan “Isi laporan”. Kerjakan semua tugasnya.",
+     "tip": null,
+     "photo": "b:absen-tutup-2",
+     "focus": 50
+    },
+    {
+     "text": "Semua sudah dicentang dan difoto? Tekan “Kirim laporan”.",
+     "tip": null,
+     "photo": "b:absen-tutup-3",
+     "focus": 84
+    },
+    {
+     "text": "Sekarang tekan “Absen Pulang”. Lakukan di toko.",
+     "tip": "Belum muncul? Masih ada stok yang harus dihitung. Tekan “Hitung stok” dulu.",
+     "photo": "b:absen-tutup-4",
+     "focus": 51
+    },
+    {
+     "text": "Selesai. Hati-hati di jalan!",
+     "tip": null,
+     "photo": "b:absen-tutup-5",
+     "focus": 0
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "absen-gaji",
+   "topic": "absen",
+   "title": "Lihat gaji dan unduh slip",
+   "summary": "Slip PDF siap cetak",
+   "steps": [
+    {
+     "text": "Buka aplikasi Karyawan, ketuk “Gaji”. Pilih slip yang mau dilihat.",
+     "tip": null,
+     "photo": "b:absen-gaji-1",
+     "focus": 55
+    },
+    {
+     "text": "Rincian gaji dan bukti pembayaran ada di sini. Tekan “Unduh slip (PDF)” untuk menyimpannya.",
+     "tip": "Hanya Anda dan Owner yang bisa melihat gaji Anda. Slip ukurannya A4, siap dicetak.",
+     "photo": "b:absen-gaji-2",
+     "focus": 96
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "kasir-buka",
+   "topic": "kasir",
+   "title": "Buka shift kasir",
+   "summary": "Hitung uang laci, lalu mulai jualan",
+   "steps": [
+    {
+     "text": "Buka aplikasi POS. Tekan “Buka shift”.",
+     "tip": "Tertulis “Kasir belum bisa dibuka”? Absen masuk dulu di aplikasi Karyawan.",
+     "photo": "b:kasir-buka-1",
+     "focus": 61
+    },
+    {
+     "text": "Hitung uang di laci. Tulis jumlahnya dengan tombol angka. Lalu tekan “Simpan”.",
+     "tip": null,
+     "photo": "b:kasir-buka-2",
+     "focus": 94
+    },
+    {
+     "text": "Kasir sudah buka. Sekarang isi laporan buka toko di aplikasi Karyawan.",
+     "tip": null,
+     "photo": "b:kasir-buka-3",
+     "focus": 0
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "kasir-jual",
+   "topic": "kasir",
+   "title": "Jual dan terima uang tunai",
+   "summary": "Dari pilih menu sampai kembalian",
+   "steps": [
+    {
+     "text": "Ketuk menu yang dipesan.",
+     "tip": "Menu tidak terlihat? Ganti pilihan “Populer” ke kelompok lain, atau cari namanya.",
+     "photo": "b:kasir-jual-1",
+     "focus": 40
+    },
+    {
+     "text": "Pilih ukuran dan tambahan. Lalu tekan “Tambahkan”.",
+     "tip": null,
+     "photo": "b:kasir-jual-2",
+     "focus": 95
+    },
+    {
+     "text": "Sudah semua? Ketuk keranjang di bawah.",
+     "tip": null,
+     "photo": "b:kasir-jual-3",
+     "focus": 94
+    },
+    {
+     "text": "Periksa pesanan. Pilih Dine In, Take Away, atau Online Order. Lalu tekan “Bayar”.",
+     "tip": null,
+     "photo": "b:kasir-jual-4",
+     "focus": 92
+    },
+    {
+     "text": "Ketuk jumlah uang yang diberikan pembeli. Kembaliannya langsung terlihat.",
+     "tip": null,
+     "photo": "b:kasir-jual-5",
+     "focus": 47
+    },
+    {
+     "text": "Tekan “Bayar Tunai”.",
+     "tip": null,
+     "photo": "b:kasir-jual-6",
+     "focus": 94
+    },
+    {
+     "text": "Selesai. Berikan kembalian. Struk bisa dicetak. Tekan “Transaksi baru” untuk pembeli berikutnya.",
+     "tip": null,
+     "photo": "b:kasir-jual-7",
+     "focus": 71
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "kasir-kas",
+   "topic": "kasir",
+   "title": "Uang keluar dari laci",
+   "summary": "Misalnya bayar kurir atau beli es",
+   "steps": [
+    {
+     "text": "Di kasir, ketuk tombol menu di kanan atas.",
+     "tip": null,
+     "photo": "b:kasir-kas-1",
+     "focus": 4
+    },
+    {
+     "text": "Ketuk “Kas masuk / keluar”.",
+     "tip": null,
+     "photo": "b:kasir-kas-2",
+     "focus": 77
+    },
+    {
+     "text": "Pilih “Pengeluaran”. Lalu pilih uangnya untuk apa.",
+     "tip": null,
+     "photo": "b:kasir-kas-3",
+     "focus": 33
+    },
+    {
+     "text": "Tulis jumlah uangnya. Lalu tekan “Lanjut”.",
+     "tip": null,
+     "photo": "b:kasir-kas-4",
+     "focus": 96
+    },
+    {
+     "text": "Periksa lagi. Kalau benar, tekan “Simpan”.",
+     "tip": "Semua uang yang keluar dari laci harus dicatat, supaya tutup shift tidak selisih.",
+     "photo": "b:kasir-kas-5",
+     "focus": 96
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "kasir-struk",
+   "topic": "kasir",
+   "title": "Cetak ulang struk",
+   "summary": "Struk hilang atau kertas habis",
+   "steps": [
+    {
+     "text": "Di kasir, ketuk gambar struk di atas.",
+     "tip": null,
+     "photo": "b:kasir-struk-1",
+     "focus": 4
+    },
+    {
+     "text": "Cari transaksinya. Tekan “Cetak”.",
+     "tip": null,
+     "photo": "b:kasir-struk-2",
+     "focus": 94
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "kasir-tutup",
+   "topic": "kasir",
+   "title": "Tutup shift kasir",
+   "summary": "Hitung uang laci sebelum pulang",
+   "steps": [
+    {
+     "text": "Ketuk tombol menu di kanan atas, lalu “Tutup shift”.",
+     "tip": "Tertulis “Belum waktunya tutup kasir”? Tunggu sampai jam yang tertulis di situ.",
+     "photo": "b:kasir-tutup-1",
+     "focus": 79
+    },
+    {
+     "text": "Hitung semua uang di laci dengan teliti.",
+     "tip": "Pisahkan dulu berdasarkan lembarannya supaya mudah dihitung.",
+     "photo": "b:kasir-tutup-2",
+     "focus": 70
+    },
+    {
+     "text": "Tulis jumlahnya. Kalau selisih Rp0, berarti pas.",
+     "tip": null,
+     "photo": "b:kasir-tutup-3",
+     "focus": 52
+    },
+    {
+     "text": "Tekan “Tutup shift”.",
+     "tip": "Kalau ada selisih, hitung lagi. Masih selisih? Tulis alasannya di catatan.",
+     "photo": "b:kasir-tutup-4",
+     "focus": 96
+    },
+    {
+     "text": "Kasir sudah ditutup. Tekan “Lanjut tutup toko” untuk mengisi laporan tutup toko.",
+     "tip": null,
+     "photo": "b:kasir-tutup-5",
+     "focus": 96
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "stok-datang",
+   "topic": "stok",
+   "title": "Cek barang datang",
+   "summary": "Cocokkan barang dengan pesanan",
+   "steps": [
+    {
+     "text": "Buka aplikasi Stock Input. Ketuk “Barang Datang”.",
+     "tip": null,
+     "photo": "b:stok-datang-1",
+     "focus": 25
+    },
+    {
+     "text": "Pilih pesanan dari toko yang mengirim barang.",
+     "tip": null,
+     "photo": "b:stok-datang-2",
+     "focus": 44
+    },
+    {
+     "text": "Hitung barangnya satu per satu. Jumlahnya sama dengan pesanan? Tekan “Sesuai”.",
+     "tip": null,
+     "photo": "b:stok-datang-3",
+     "focus": 45
+    },
+    {
+     "text": "Jumlahnya kurang, lebih, atau rusak? Tekan “Ada masalah”.",
+     "tip": null,
+     "photo": "b:stok-datang-4",
+     "focus": 50
+    },
+    {
+     "text": "Pilih masalahnya. Tulis jumlah yang benar-benar datang. Lalu tekan “Simpan”.",
+     "tip": "Kalau ada barang rusak, barangnya wajib difoto.",
+     "photo": "b:stok-datang-5",
+     "focus": 96
+    },
+    {
+     "text": "Foto semua barang yang datang, atau notanya.",
+     "tip": null,
+     "photo": "b:stok-datang-6",
+     "focus": 61
+    },
+    {
+     "text": "Tekan “Kirim hasil cek”. Admin akan memeriksa.",
+     "tip": null,
+     "photo": "b:stok-datang-7",
+     "focus": 84
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "stok-hitung",
+   "topic": "stok",
+   "title": "Hitung stok",
+   "summary": "Tulis jumlah barang yang ada sekarang",
+   "steps": [
+    {
+     "text": "Buka Stock Input, ketuk “Hitung”. Ini daftar barang yang harus dihitung hari ini.",
+     "tip": null,
+     "photo": "b:stok-hitung-1",
+     "focus": 0
+    },
+    {
+     "text": "Hitung barangnya. Tulis angkanya. Angka langsung tersimpan sendiri.",
+     "tip": "Perhatikan satuannya: pcs = buah, g = gram, ml = mililiter.",
+     "photo": "b:stok-hitung-2",
+     "focus": 50
+    },
+    {
+     "text": "Barangnya tidak ada sama sekali? Tekan “Habis”.",
+     "tip": null,
+     "photo": "b:stok-hitung-3",
+     "focus": 37
+    },
+    {
+     "text": "Semua sudah dihitung? Tekan “Kirim hitungan”.",
+     "tip": "Tulis jumlah yang sebenarnya. Jangan menebak.",
+     "photo": "b:stok-hitung-4",
+     "focus": 84
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "stok-lapor",
+   "topic": "stok",
+   "title": "Lapor barang habis atau rusak",
+   "summary": "Beri tahu Admin dengan foto",
+   "steps": [
+    {
+     "text": "Buka Stock Input, ketuk “Lapor”. Lalu tekan “Buat laporan”.",
+     "tip": null,
+     "photo": "b:stok-lapor-1",
+     "focus": 23
+    },
+    {
+     "text": "Pilih masalahnya: habis, hampir habis, rusak, atau lainnya.",
+     "tip": null,
+     "photo": "b:stok-lapor-2",
+     "focus": 32
+    },
+    {
+     "text": "Pilih barangnya. Kalau rusak, tulis berapa yang rusak.",
+     "tip": "Perhatikan satuannya. 250 g = 250 gram.",
+     "photo": "b:stok-lapor-3",
+     "focus": 59
+    },
+    {
+     "text": "Tekan “Ambil foto” dan foto barangnya.",
+     "tip": null,
+     "photo": "b:stok-lapor-4",
+     "focus": 70
+    },
+    {
+     "text": "Tekan “Kirim laporan”. Admin langsung melihatnya.",
+     "tip": "Salah tulis? Ketuk titik tiga di laporan Anda, lalu pilih “Koreksi” atau “Batalkan”. Hanya bisa di hari yang sama.",
+     "photo": "b:stok-lapor-5",
+     "focus": 95
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "beli-ro",
+   "topic": "beli",
+   "title": "Buat Request Order",
+   "summary": "Rencana pesan bahan ke supplier",
+   "steps": [
+    {
+     "text": "Buka aplikasi Purchase, tekan “Request Order”. Pilih dulu supplier atau pabriknya.",
+     "tip": null,
+     "photo": "b:beli-ro-1",
+     "focus": 42
+    },
+    {
+     "text": "Tekan “Tambah bahan”. Yang muncul hanya bahan dari supplier itu.",
+     "tip": null,
+     "photo": "b:beli-ro-2",
+     "focus": 50
+    },
+    {
+     "text": "Tulis jumlahnya. Harganya terisi sendiri.",
+     "tip": null,
+     "photo": "b:beli-ro-3",
+     "focus": 50
+    },
+    {
+     "text": "Tekan “Simpan Request Order”.",
+     "tip": "Ini baru rencana. Stok bertambah setelah barangnya dibeli dan diperiksa.",
+     "photo": "b:beli-ro-4",
+     "focus": 84
+    },
+    {
+     "text": "Gambar kotak untuk supplier langsung jadi. Tekan gambarnya atau “Unduh”, lalu kirim lewat WhatsApp.",
+     "tip": "Gambar hanya berisi bahan, jumlah, dan catatan. Harga tidak ikut. Daftar panjang dibagi jadi beberapa gambar (1/2, 2/2).",
+     "photo": "b:beli-ro-5",
+     "focus": 50
+    },
+    {
+     "text": "Request Order ini juga muncul di menu “Pembelian” dengan tanda “Menunggu konfirmasi”. Setelah supplier setuju, tekan “Konfirmasi jadi pembelian”.",
+     "tip": "Stok baru bertambah setelah barangnya diterima dan diperiksa.",
+     "photo": "b:beli-ro-6",
+     "focus": 40
+    }
+   ]
+  },
+  {
+   "audience": "all",
+   "key": "beli-catat",
+   "topic": "beli",
+   "title": "Catat belanja bahan",
+   "summary": "Setelah belanja di pasar atau toko",
+   "steps": [
+    {
+     "text": "Buka aplikasi Purchase. Ketuk tombol bulat “Beli”.",
+     "tip": null,
+     "photo": "b:beli-catat-1",
+     "focus": 96
+    },
+    {
+     "text": "Ketuk “Supplier”, lalu pilih toko tempat Anda belanja.",
+     "tip": "Toko tidak ada di daftar? Centang “Toko belum terdaftar”, lalu tulis namanya.",
+     "photo": "b:beli-catat-2",
+     "focus": 42
+    },
+    {
+     "text": "Tekan “Tambah bahan”. Pilih bahan yang dibeli.",
+     "tip": null,
+     "photo": "b:beli-catat-3",
+     "focus": 51
+    },
+    {
+     "text": "Tulis jumlah dan harganya. Lihat satuannya baik-baik.",
+     "tip": "Contoh: 1 kilogram = 1.000 gram. Satuan bisa diganti.",
+     "photo": "b:beli-catat-4",
+     "focus": 50
+    },
+    {
+     "text": "Buka “Nota, ongkir, diskon, foto”. Lalu foto notanya.",
+     "tip": null,
+     "photo": "b:beli-catat-5",
+     "focus": 59
+    },
+    {
+     "text": "Tekan “Kirim ke Admin”. Selesai.",
+     "tip": "Simpan nota aslinya untuk diberikan ke Admin.",
+     "photo": "b:beli-catat-6",
+     "focus": 81
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kas-saldo",
+   "topic": "kas",
+   "title": "Atur saldo awal Cashflow",
+   "summary": "Cukup sekali di awal",
+   "steps": [
+    {
+     "text": "Buka Cashflow, menu “Pengaturan”. Tulis semua uang usaha Anda sekarang: laci + bank + e-wallet.",
+     "tip": "Cashflow hanya punya satu saldo. Tidak perlu memisahkan rekening.",
+     "photo": "b:kas-saldo-1",
+     "focus": 57
+    },
+    {
+     "text": "Tekan “Simpan”.",
+     "tip": null,
+     "photo": "b:kas-saldo-2",
+     "focus": 70
+    },
+    {
+     "text": "Saldo muncul di halaman depan. Penjualan kasir masuk sendiri, tidak perlu dicatat lagi.",
+     "tip": null,
+     "photo": "b:kas-saldo-3",
+     "focus": 0
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kas-catat",
+   "topic": "kas",
+   "title": "Catat uang masuk atau keluar",
+   "summary": "Listrik, gaji, sewa, dan lain-lain",
+   "steps": [
+    {
+     "text": "Buka Cashflow. Tekan “Catat”.",
+     "tip": null,
+     "photo": "b:kas-catat-1",
+     "focus": 96
+    },
+    {
+     "text": "Pilih uang masuk atau keluar. Tulis jumlahnya, lalu pilih kategorinya.",
+     "tip": null,
+     "photo": "b:kas-catat-2",
+     "focus": 43
+    },
+    {
+     "text": "Tekan “Simpan”. Saldo langsung berubah.",
+     "tip": "Belanja bahan dibayar lewat menu “Pembelian”, jangan dicatat dua kali.",
+     "photo": "b:kas-catat-3",
+     "focus": 96
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-cabang",
+   "topic": "kelola",
+   "title": "Atur lokasi dan jam toko",
+   "summary": "Alamat, jam buka, dan jam mulai tutup toko",
+   "steps": [
+    {
+     "text": "Di Portal, buka menu “Cabang”. Tekan “Ubah”.",
+     "tip": null,
+     "photo": "b:kelola-cabang-1",
+     "focus": 54
+    },
+    {
+     "text": "Isi “Nama Cabang” saja, misalnya “Outlet - Buduk”. Nama usaha “Warung Van Damik” sudah terpisah.",
+     "tip": null,
+     "photo": "b:kelola-cabang-2",
+     "focus": 21
+    },
+    {
+     "text": "Isi “Lokasi”. Boleh tempel link dari Google Maps, boleh tulis alamatnya.",
+     "tip": "Di Google Maps: cari tokonya, tekan “Bagikan”, lalu “Salin link”.",
+     "photo": "b:kelola-cabang-3",
+     "focus": 37
+    },
+    {
+     "text": "Isi jam buka dan jam tutup. Lalu isi “Tutup toko boleh dimulai pukul”.",
+     "tip": "Sebelum jam itu karyawan belum bisa menutup kasir, mengisi laporan tutup toko, atau absen pulang.",
+     "photo": "b:kelola-cabang-4",
+     "focus": 54
+    },
+    {
+     "text": "Tekan “Simpan”.",
+     "tip": null,
+     "photo": "b:kelola-cabang-5",
+     "focus": 96
+    },
+    {
+     "text": "Punya cabang baru? Tekan “Tambah Cabang”. Lalu di menu “Pengguna”, pilih karyawan yang bekerja di cabang itu.",
+     "tip": "Stok, kasir, absen, dan keuangan setiap cabang terpisah.",
+     "photo": null
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-karyawan",
+   "topic": "kelola",
+   "title": "Tambah karyawan baru",
+   "summary": "Buat akun, beri akses, lalu daftarkan",
+   "steps": [
+    {
+     "text": "Di Portal, buka menu “Pengguna”. Tekan “Undang Pengguna”.",
+     "tip": null,
+     "photo": "b:kelola-karyawan-1",
+     "focus": 16
+    },
+    {
+     "text": "Tulis email, nama, dan jabatannya.",
+     "tip": "Satu orang satu akun. Jangan memakai akun bersama-sama.",
+     "photo": "b:kelola-karyawan-2",
+     "focus": 48
+    },
+    {
+     "text": "Centang aplikasi yang boleh dibuka. Minimal: Karyawan, Stock Input, dan Panduan. Kasir tambah POS.",
+     "tip": null,
+     "photo": "b:kelola-karyawan-3",
+     "focus": 53
+    },
+    {
+     "text": "Tekan “Salin Link”. Kirim link itu ke karyawan lewat WhatsApp.",
+     "tip": "Link hanya tampil sekali. Karyawan membukanya untuk membuat password sendiri.",
+     "photo": "b:kelola-karyawan-4",
+     "focus": 43
+    },
+    {
+     "text": "Buka aplikasi Karyawan, menu “Karyawan”. Tekan “Tambah”, lalu pilih namanya.",
+     "tip": null,
+     "photo": "b:kelola-karyawan-5",
+     "focus": 12
+    },
+    {
+     "text": "Terakhir, atur jadwal kerja dan gajinya. Tanpa jadwal, karyawan belum bisa absen.",
+     "tip": null,
+     "photo": null
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-hapus",
+   "topic": "kelola",
+   "title": "Karyawan berhenti bekerja",
+   "summary": "Nonaktifkan atau hapus",
+   "steps": [
+    {
+     "text": "Buka aplikasi Karyawan, menu “Karyawan”. Ketuk nama orangnya.",
+     "tip": null,
+     "photo": "b:kelola-hapus-1",
+     "focus": 45
+    },
+    {
+     "text": "Berhenti sementara? Tekan “Nonaktifkan”. Bisa diaktifkan lagi kapan saja.",
+     "tip": null,
+     "photo": "b:kelola-hapus-2",
+     "focus": 73
+    },
+    {
+     "text": "Berhenti seterusnya? Tekan “Hapus”.",
+     "tip": null,
+     "photo": "b:kelola-hapus-3",
+     "focus": 83
+    },
+    {
+     "text": "Ketik namanya, lalu tekan “Hapus karyawan”.",
+     "tip": "Akunnya hilang, tetapi riwayat absen, kasir, dan slip gajinya tetap tersimpan.",
+     "photo": "b:kelola-hapus-4",
+     "focus": 75
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-jadwal",
+   "topic": "kelola",
+   "title": "Atur jadwal kerja",
+   "summary": "Jam masuk, jam pulang, dan hari libur",
+   "steps": [
+    {
+     "text": "Buka aplikasi Karyawan, menu “Karyawan”. Ketuk nama orangnya.",
+     "tip": null,
+     "photo": "b:kelola-jadwal-1",
+     "focus": 45
+    },
+    {
+     "text": "Pilih “Jadwal”. Centang hari kerjanya, lalu isi jam masuk dan jam pulang.",
+     "tip": "Hari yang tidak dicentang berarti libur.",
+     "photo": "b:kelola-jadwal-2",
+     "focus": 47
+    },
+    {
+     "text": "Tekan “Simpan jadwal”.",
+     "tip": null,
+     "photo": "b:kelola-jadwal-3",
+     "focus": 52
+    },
+    {
+     "text": "Tukar hari atau lembur sekali saja? Pakai “Ubah satu hari”. Sakit atau izin? Pakai “Catat izin / sakit”.",
+     "tip": null,
+     "photo": "b:kelola-jadwal-4",
+     "focus": 77
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-lokasi",
+   "topic": "kelola",
+   "title": "Atur lokasi dan jam absen",
+   "summary": "Supaya absen hanya bisa di toko",
+   "steps": [
+    {
+     "text": "Berdirilah di toko. Buka aplikasi Karyawan, menu “Aturan & Lokasi”. Tekan “Pakai lokasi saya sekarang”.",
+     "tip": "Sedang tidak di toko? Pakai “Isi dari Google Maps”.",
+     "photo": "b:kelola-lokasi-1",
+     "focus": 40
+    },
+    {
+     "text": "Tulis jarak paling jauh dari toko. Saran: 100 meter.",
+     "tip": null,
+     "photo": "b:kelola-lokasi-2",
+     "focus": 50
+    },
+    {
+     "text": "Buka “Jam absen”. Di sini Anda mengatur berapa menit sebelum jam kerja karyawan boleh absen.",
+     "tip": null,
+     "photo": "b:kelola-lokasi-3",
+     "focus": 50
+    },
+    {
+     "text": "Tekan “Simpan aturan”.",
+     "tip": null,
+     "photo": "b:kelola-lokasi-4",
+     "focus": 87
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-tugas",
+   "topic": "kelola",
+   "title": "Buat tugas toko dengan contoh foto",
+   "summary": "Untuk laporan buka dan tutup toko",
+   "steps": [
+    {
+     "text": "Buka aplikasi Karyawan, menu “Daftar Tugas”. Tekan “Tugas baru”.",
+     "tip": null,
+     "photo": "b:kelola-tugas-1",
+     "focus": 14
+    },
+    {
+     "text": "Tulis nama tugas yang jelas.",
+     "tip": null,
+     "photo": "b:kelola-tugas-2",
+     "focus": 21
+    },
+    {
+     "text": "Pilih muncul di laporan mana: Buka Toko, Tutup Toko, atau Keduanya.",
+     "tip": "Bisa dipindah kapan saja. Contoh foto dan riwayatnya tidak hilang.",
+     "photo": "b:kelola-tugas-3",
+     "focus": 32
+    },
+    {
+     "text": "Pilih kapan dikerjakan: setiap hari, hari tertentu, tanggal tertentu tiap bulan, setiap beberapa hari, atau tanggal pilihan. Contoh: “Setiap 3 hari” mulai hari ini.",
+     "tip": "Karyawan hanya melihat tugas yang jadwalnya hari itu, lengkap dengan tanggal berikutnya.",
+     "photo": "b:kelola-tugas-4",
+     "focus": 52
+    },
+    {
+     "text": "Tekan “Pilih foto” untuk memasang contoh foto yang benar.",
+     "tip": null,
+     "photo": "b:kelola-tugas-5",
+     "focus": 52
+    },
+    {
+     "text": "Geser dan cubit foto supaya pas di dalam kotak. Lalu tekan “Pakai foto”.",
+     "tip": null,
+     "photo": "b:kelola-tugas-6",
+     "focus": 94
+    },
+    {
+     "text": "“Wajib pakai foto” sudah menyala. Matikan kalau tugasnya cukup dicentang.",
+     "tip": null,
+     "photo": "b:kelola-tugas-7",
+     "focus": 52
+    },
+    {
+     "text": "Tekan “Simpan”. Karyawan langsung melihat tugas dan contohnya.",
+     "tip": null,
+     "photo": "b:kelola-tugas-8",
+     "focus": 96
+    },
+    {
+     "text": "Atur urutannya: tahan tanda titik-titik di kiri lalu geser. Boleh juga tekan panah naik atau turun.",
+     "tip": "Urutan ini sama dengan yang dilihat karyawan.",
+     "photo": "b:kelola-tugas-9",
+     "focus": 40
+    },
+    {
+     "text": "Tekan “Preview” untuk melihat tampilannya di HP karyawan. Tidak ada yang terkirim.",
+     "tip": null,
+     "photo": "b:kelola-tugas-10",
+     "focus": 24
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-stok",
+   "topic": "kelola",
+   "title": "Setujui barang datang dan hitungan stok",
+   "summary": "Stok berubah setelah Anda setujui",
+   "steps": [
+    {
+     "text": "Buka Stock Input. Angka merah di “Periksa” artinya ada yang menunggu Anda.",
+     "tip": null,
+     "photo": "b:kelola-stok-1",
+     "focus": 25
+    },
+    {
+     "text": "Ketuk yang mau diperiksa.",
+     "tip": null,
+     "photo": "b:kelola-stok-2",
+     "focus": 31
+    },
+    {
+     "text": "Lihat jumlah dan fotonya. Kalau benar, tekan “Setujui”. Barang langsung masuk stok.",
+     "tip": "Ada yang salah? Pilih cek ulang, lalu tulis alasannya.",
+     "photo": "b:kelola-stok-3",
+     "focus": 87
+    },
+    {
+     "text": "Untuk hitung stok, Anda melihat selisihnya. Pilih “Ikuti hitungan” atau “Biarkan”. Lalu tekan “Setujui”.",
+     "tip": null,
+     "photo": "b:kelola-stok-4",
+     "focus": 84
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-rusak",
+   "topic": "kelola",
+   "title": "Bahan rusak dan Food Waste",
+   "summary": "Kerugian bahan rusak masuk Cashflow sendiri",
+   "steps": [
+    {
+     "text": "Laporan barang rusak dihitung nilainya secara otomatis. Kalau harganya belum diketahui, tekan “Isi harga”.",
+     "tip": null,
+     "photo": "b:kelola-rusak-1",
+     "focus": 65
+    },
+    {
+     "text": "Tulis harga dan satuannya. Lalu tekan “Simpan harga”.",
+     "tip": null,
+     "photo": "b:kelola-rusak-2",
+     "focus": 96
+    },
+    {
+     "text": "Di Cashflow, nilainya muncul di “Food Waste”. Ketuk untuk melihat rinciannya.",
+     "tip": "Saldo kas tidak berkurang lagi, karena uangnya sudah keluar saat bahan dibeli.",
+     "photo": "b:kelola-rusak-3",
+     "focus": 50
+    },
+    {
+     "text": "Laporannya salah? Buka laporannya di Stock Input, ketuk titik tiga, lalu pilih “Koreksi” atau “Batalkan”. Cashflow ikut berubah.",
+     "tip": null,
+     "photo": null
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-supplier",
+   "topic": "kelola",
+   "title": "Atur bahan dan harga supplier",
+   "summary": "Supaya Request Order terisi sendiri",
+   "steps": [
+    {
+     "text": "Buka Purchase, menu “Data Master”, pilih “Supplier”. Ketuk nama supplier atau pabriknya.",
+     "tip": null,
+     "photo": "b:kelola-supplier-1",
+     "focus": 47
+    },
+    {
+     "text": "Tekan “Tambah atau lepas bahan”. Centang semua bahan yang dijual di situ.",
+     "tip": null,
+     "photo": "b:kelola-supplier-2",
+     "focus": 81
+    },
+    {
+     "text": "Tulis harganya dan pilih satuannya.",
+     "tip": "Harga ini muncul sendiri di Request Order. Request Order yang lama tidak berubah.",
+     "photo": "b:kelola-supplier-3",
+     "focus": 50
+    },
+    {
+     "text": "Tekan “Simpan daftar bahan”.",
+     "tip": null,
+     "photo": "b:kelola-supplier-4",
+     "focus": 84
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-gaji",
+   "topic": "kelola",
+   "title": "Bayar gaji dan kirim slip",
+   "summary": "Hitung, sahkan, lalu catat bukti bayar",
+   "steps": [
+    {
+     "text": "Buka aplikasi Karyawan, menu “Gaji”. Tekan “Hitung gaji”.",
+     "tip": "Pastikan aturan gaji tiap karyawan sudah diisi di menu “Karyawan”.",
+     "photo": "b:kelola-gaji-1",
+     "focus": 12
+    },
+    {
+     "text": "Pilih tanggal awal dan akhir. Lalu tekan “Hitung”.",
+     "tip": null,
+     "photo": "b:kelola-gaji-2",
+     "focus": 96
+    },
+    {
+     "text": "Periksa gaji setiap orang. Ketuk namanya untuk menambah bonus atau potongan. Kalau benar, tekan “Sahkan gaji”.",
+     "tip": null,
+     "photo": "b:kelola-gaji-3",
+     "focus": 68
+    },
+    {
+     "text": "Sudah transfer? Ketuk nama karyawan, lalu tekan “Catat bayar”.",
+     "tip": null,
+     "photo": "b:kelola-gaji-4",
+     "focus": 96
+    },
+    {
+     "text": "Pasang foto bukti transfer. Lalu tekan “Simpan”.",
+     "tip": null,
+     "photo": "b:kelola-gaji-5",
+     "focus": 96
+    },
+    {
+     "text": "Selesai. Karyawan bisa melihat bukti dan mengunduh slip gajinya sendiri.",
+     "tip": null,
+     "photo": "b:kelola-gaji-6",
+     "focus": 70
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-produk",
+   "topic": "kelola",
+   "title": "Tambah atau ubah menu jualan",
+   "summary": "Foto, harga, dan menu populer",
+   "steps": [
+    {
+     "text": "Buka POS, masuk ke “Produk”. Tekan “+ Produk” untuk menu baru, atau ketuk menu yang mau diubah.",
+     "tip": null,
+     "photo": "b:kelola-produk-1",
+     "focus": 12
+    },
+    {
+     "text": "Ketuk “Ganti foto” untuk memasang foto menu. Fotonya bisa digeser dan diperbesar.",
+     "tip": null,
+     "photo": "b:kelola-produk-2",
+     "focus": 39
+    },
+    {
+     "text": "Nyalakan “Populer” supaya menu ini selalu paling atas di layar kasir.",
+     "tip": null,
+     "photo": "b:kelola-produk-3",
+     "focus": 59
+    },
+    {
+     "text": "Tekan “Simpan perubahan”.",
+     "tip": null,
+     "photo": "b:kelola-produk-4",
+     "focus": 68
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-struk",
+   "topic": "kelola",
+   "title": "Atur struk dan diskon kasir",
+   "summary": "Lihat contoh struk sebelum disimpan",
+   "steps": [
+    {
+     "text": "Buka POS, masuk ke “Pengaturan”. Isi nama usaha, alamat, dan telepon.",
+     "tip": null,
+     "photo": "b:kelola-struk-1",
+     "focus": 50
+    },
+    {
+     "text": "Contoh struknya langsung berubah di bawah.",
+     "tip": null,
+     "photo": "b:kelola-struk-2",
+     "focus": 50
+    },
+    {
+     "text": "“Kasir boleh memberi diskon” dimatikan? Maka tombol diskon tidak muncul di layar kasir.",
+     "tip": null,
+     "photo": "b:kelola-struk-3",
+     "focus": 62
+    },
+    {
+     "text": "Tekan “Simpan pengaturan”.",
+     "tip": null,
+     "photo": "b:kelola-struk-4",
+     "focus": 84
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-kategori",
+   "topic": "kelola",
+   "title": "Atur kategori bahan",
+   "summary": "Supaya daftar bahan rapi",
+   "steps": [
+    {
+     "text": "Buka Purchase, menu “Data Master”, pilih “Kategori”. Tekan “+ Kategori” untuk membuat yang baru.",
+     "tip": null,
+     "photo": "b:kelola-kategori-1",
+     "focus": 12
+    },
+    {
+     "text": "Tekan “Isi bahan” untuk memilih bahan apa saja yang masuk kategori itu.",
+     "tip": null,
+     "photo": "b:kelola-kategori-2",
+     "focus": 27
+    },
+    {
+     "text": "Centang bahannya, lalu tekan “Simpan”.",
+     "tip": null,
+     "photo": "b:kelola-kategori-3",
+     "focus": 96
+    }
+   ]
+  },
+  {
+   "audience": "admin",
+   "key": "kelola-panduan",
+   "topic": "kelola",
+   "title": "Tulis panduan sendiri",
+   "summary": "Resep, aturan toko, cara pakai mesin",
+   "steps": [
+    {
+     "text": "Buka aplikasi Panduan, menu “Kelola”. Tekan “+ Panduan”.",
+     "tip": null,
+     "photo": "b:kelola-panduan-1",
+     "focus": 12
+    },
+    {
+     "text": "Tulis judul dan pilih topiknya.",
+     "tip": null,
+     "photo": "b:kelola-panduan-2",
+     "focus": 32
+    },
+    {
+     "text": "Satu langkah, satu kalimat pendek, satu gambar.",
+     "tip": null,
+     "photo": "b:kelola-panduan-3",
+     "focus": 50
+    },
+    {
+     "text": "Tekan “Tambah langkah” untuk langkah berikutnya. Kalau selesai, tekan “Simpan panduan”.",
+     "tip": null,
+     "photo": "b:kelola-panduan-4",
+     "focus": 74
+    }
+   ]
+  }
+ ]
+}

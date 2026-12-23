@@ -1,0 +1,84 @@
+[
+  {
+    "project": "vdos-portal",
+    "dir": "Portal Login/portal-web",
+    "domain": "vandamik.lnyk.my.id",
+    "stageDomain": "portal-v.vandamik.lnyk.my.id",
+    "origin": "api.vandamik.lnyk.my.id",
+    "stageOrigin": "api.vandamik.lnyk.my.id",
+    "configFromHealth": "api.vandamik.lnyk.my.id",
+    "shellCache": "no-store",
+    "frameSrc": "'none'",
+    "proxy": ["v1"]
+  },
+  {
+    "project": "vdos-pos",
+    "dir": "POS",
+    "domain": "pos.vandamik.lnyk.my.id",
+    "stageDomain": "pos-v.vandamik.lnyk.my.id",
+    "origin": "pos-api.vandamik.lnyk.my.id",
+    "stageOrigin": "pos.vandamik.lnyk.my.id",
+    "proxy": ["api"],
+    "passthrough": ["uploads"]
+  },
+  {
+    "project": "vdos-inventory",
+    "dir": "Inventory-Purchase",
+    "domain": "inventory.vandamik.lnyk.my.id",
+    "stageDomain": "inventory-v.vandamik.lnyk.my.id",
+    "origin": "inventory-api.vandamik.lnyk.my.id",
+    "stageOrigin": "inventory.vandamik.lnyk.my.id",
+    "permissions": "camera=(self), microphone=(), geolocation=(), payment=(), usb=()",
+    "proxy": ["api"]
+  },
+  {
+    "project": "vdos-cashflow",
+    "dir": "Cashflow",
+    "domain": "cashflow.vandamik.lnyk.my.id",
+    "stageDomain": "cashflow-v.vandamik.lnyk.my.id",
+    "origin": "cashflow-api.vandamik.lnyk.my.id",
+    "stageOrigin": "cashflow.vandamik.lnyk.my.id",
+    "proxy": ["api"]
+  },
+  {
+    "project": "vdos-karyawan",
+    "dir": "Karyawan",
+    "domain": "karyawan.vandamik.lnyk.my.id",
+    "stageDomain": "karyawan-v.vandamik.lnyk.my.id",
+    "origin": "karyawan-api.vandamik.lnyk.my.id",
+    "stageOrigin": "karyawan.vandamik.lnyk.my.id",
+    "permissions": "camera=(self), microphone=(), geolocation=(self), payment=(), usb=()",
+    "proxy": ["api"]
+  },
+  {
+    "project": "vdos-stock",
+    "dir": "Stock-Input",
+    "domain": "stock.vandamik.lnyk.my.id",
+    "stageDomain": "stock-v.vandamik.lnyk.my.id",
+    "origin": "stock-api.vandamik.lnyk.my.id",
+    "stageOrigin": "stock-api.vandamik.lnyk.my.id",
+    "permissions": "camera=(self), microphone=(), geolocation=(), payment=(), usb=()",
+    "proxy": ["api"]
+  },
+  {
+    "project": "vdos-panduan",
+    "dir": "Panduan",
+    "domain": "panduan.vandamik.lnyk.my.id",
+    "stageDomain": "panduan-v.vandamik.lnyk.my.id",
+    "origin": "panduan-api.vandamik.lnyk.my.id",
+    "stageOrigin": "panduan-api.vandamik.lnyk.my.id",
+    "permissions": "camera=(self), microphone=(), geolocation=(), payment=(), usb=()",
+    "proxy": ["api"]
+  },
+  {
+    "project": "vdos-kontrak",
+    "dir": "Kontrak",
+    "domain": "kontrak.vandamik.lnyk.my.id",
+    "stageDomain": "kontrak-v.vandamik.lnyk.my.id",
+    "origin": "kontrak-api.vandamik.lnyk.my.id",
+    "stageOrigin": "kontrak-api.vandamik.lnyk.my.id",
+    "permissions": "camera=(self), microphone=(), geolocation=(), payment=(), usb=()",
+    "proxy": ["api"],
+    "pages": { "kontrak": "kandidat.php" }
+  }
+]

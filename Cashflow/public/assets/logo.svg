@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Van Damik Cashflow">
+  <rect width="96" height="96" rx="22" fill="#f93903"/>
+  <path d="M22 34h46a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H28a6 6 0 0 1-6-6z" fill="#fff"/>
+  <path d="M22 34l34-10a4 4 0 0 1 5 3.8V34" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="58" y="47" width="18" height="14" rx="4" fill="#f93903"/>
+  <circle cx="65" cy="54" r="3" fill="#fff"/>
+  <path d="M32 62l9-9 7 6 9-11" fill="none" stroke="#f93903" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,158 @@
+[
+  {
+    "key": "pkwt",
+    "name": "Kontrak waktu tertentu",
+    "contract_type": "pkwt",
+    "title": "Perjanjian Kerja Waktu Tertentu",
+    "intro": "Pada {{tanggal_kontrak}}, kedua pihak yang tersebut di atas sepakat membuat perjanjian kerja dengan ketentuan sebagai berikut.",
+    "closing": "Perjanjian ini dibuat dan disetujui oleh kedua pihak dalam keadaan sadar dan tanpa paksaan. Setiap pihak menyimpan salinan yang sama isinya.",
+    "fields": [
+      {
+        "key": "tanggal_gajian",
+        "label": "Gaji dibayar setiap tanggal",
+        "hint": "Contoh: 1. Ditulis di pasal Gaji.",
+        "required": true
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Posisi dan Penempatan",
+        "body": "1. Perusahaan mempekerjakan Karyawan sebagai {{jabatan}}.\n2. Karyawan ditempatkan di {{nama_cabang}}, {{alamat_cabang}}, {{wilayah_cabang}}.\n3. Penanggung jawab di tempat kerja adalah {{penanggung_jawab_cabang}}.",
+        "optional": false
+      },
+      {
+        "heading": "Masa Kerja",
+        "body": "1. Perjanjian ini berlaku selama {{masa_kontrak}}, mulai {{tanggal_mulai}} sampai {{tanggal_selesai}}.\n2. Perpanjangan hanya berlaku bila disepakati kedua pihak secara tertulis.",
+        "optional": false
+      },
+      {
+        "heading": "Gaji",
+        "body": "1. Perusahaan membayar gaji sebesar {{gaji}} ({{gaji_terbilang}} rupiah) per bulan.\n2. Gaji dibayar setiap tanggal {{tanggal_gajian}}.",
+        "optional": false
+      },
+      {
+        "heading": "Waktu Kerja",
+        "body": "1. Hari kerja: {{hari_kerja}}.\n2. Jam kerja: pukul {{jam_masuk}} sampai {{jam_selesai}}.\n3. Jam operasional cabang: {{jam_operasional}}.",
+        "optional": false
+      },
+      {
+        "heading": "Kewajiban Karyawan",
+        "body": "1. Melaksanakan pekerjaan sesuai jabatan dengan baik dan bertanggung jawab.\n2. Hadir sesuai jadwal kerja dan memberi tahu penanggung jawab bila berhalangan.\n3. Menjaga kebersihan, peralatan, dan nama baik Perusahaan.\n4. Mengikuti aturan kerja yang disampaikan oleh Perusahaan.",
+        "optional": false
+      },
+      {
+        "heading": "Hak Karyawan",
+        "body": "1. Menerima gaji sesuai perjanjian ini.\n2. Mendapat penjelasan tentang tugas dan aturan kerja.",
+        "optional": false
+      },
+      {
+        "heading": "Hak dan Kewajiban Perusahaan",
+        "body": "1. Perusahaan berhak memberi tugas dan arahan yang sesuai dengan jabatan Karyawan.\n2. Perusahaan wajib membayar gaji tepat waktu.\n3. Perusahaan wajib menyediakan tempat dan peralatan kerja yang layak.",
+        "optional": false
+      },
+      {
+        "heading": "Ketentuan Khusus Cabang",
+        "body": "{{info_cabang}}",
+        "optional": true
+      },
+      {
+        "heading": "Ketentuan Tambahan",
+        "body": "{{ketentuan_tambahan}}",
+        "optional": true
+      },
+      {
+        "heading": "Pengunduran Diri",
+        "body": "1. Karyawan yang ingin mengundurkan diri atau berhenti bekerja wajib memberi tahu Perusahaan secara tertulis paling lambat 1 (satu) bulan sebelum hari kerja terakhirnya.\n2. Bila Karyawan berhenti tanpa pemberitahuan sebagaimana disebut di atas, sisa gaji yang belum dibayarkan hanya diberikan sebesar 50% (lima puluh persen). Selebihnya menjadi kompensasi bagi Perusahaan.",
+        "optional": false
+      },
+      {
+        "heading": "Berakhirnya Perjanjian",
+        "body": "1. Perjanjian ini berakhir pada {{tanggal_selesai}}, kecuali diperpanjang.\n2. Pihak yang ingin mengakhiri perjanjian lebih awal memberi tahu pihak lain secara tertulis paling lambat 1 (satu) bulan sebelumnya.\n3. Pada hari terakhir, Karyawan mengembalikan semua barang milik Perusahaan.",
+        "optional": false
+      },
+      {
+        "heading": "Perubahan dan Penyelesaian Masalah",
+        "body": "1. Perubahan isi perjanjian ini hanya berlaku bila disetujui kedua pihak secara tertulis.\n2. Bila ada perbedaan pendapat, kedua pihak menyelesaikannya lebih dulu dengan musyawarah.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "key": "pkwtt",
+    "name": "Karyawan tetap",
+    "contract_type": "pkwtt",
+    "title": "Perjanjian Kerja Waktu Tidak Tertentu",
+    "intro": "Pada {{tanggal_kontrak}}, kedua pihak yang tersebut di atas sepakat membuat perjanjian kerja dengan ketentuan sebagai berikut.",
+    "closing": "Perjanjian ini dibuat dan disetujui oleh kedua pihak dalam keadaan sadar dan tanpa paksaan. Setiap pihak menyimpan salinan yang sama isinya.",
+    "fields": [
+      {
+        "key": "tanggal_gajian",
+        "label": "Gaji dibayar setiap tanggal",
+        "hint": "Contoh: 1. Ditulis di pasal Gaji.",
+        "required": true
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Posisi dan Penempatan",
+        "body": "1. Perusahaan mempekerjakan Karyawan sebagai {{jabatan}}.\n2. Karyawan ditempatkan di {{nama_cabang}}, {{alamat_cabang}}, {{wilayah_cabang}}.\n3. Penanggung jawab di tempat kerja adalah {{penanggung_jawab_cabang}}.",
+        "optional": false
+      },
+      {
+        "heading": "Masa Kerja",
+        "body": "Perjanjian ini berlaku mulai {{tanggal_mulai}} untuk waktu yang tidak ditentukan.",
+        "optional": false
+      },
+      {
+        "heading": "Gaji",
+        "body": "1. Perusahaan membayar gaji sebesar {{gaji}} ({{gaji_terbilang}} rupiah) per bulan.\n2. Gaji dibayar setiap tanggal {{tanggal_gajian}}.",
+        "optional": false
+      },
+      {
+        "heading": "Waktu Kerja",
+        "body": "1. Hari kerja: {{hari_kerja}}.\n2. Jam kerja: pukul {{jam_masuk}} sampai {{jam_selesai}}.\n3. Jam operasional cabang: {{jam_operasional}}.",
+        "optional": false
+      },
+      {
+        "heading": "Kewajiban Karyawan",
+        "body": "1. Melaksanakan pekerjaan sesuai jabatan dengan baik dan bertanggung jawab.\n2. Hadir sesuai jadwal kerja dan memberi tahu penanggung jawab bila berhalangan.\n3. Menjaga kebersihan, peralatan, dan nama baik Perusahaan.\n4. Mengikuti aturan kerja yang disampaikan oleh Perusahaan.",
+        "optional": false
+      },
+      {
+        "heading": "Hak Karyawan",
+        "body": "1. Menerima gaji sesuai perjanjian ini.\n2. Mendapat penjelasan tentang tugas dan aturan kerja.",
+        "optional": false
+      },
+      {
+        "heading": "Hak dan Kewajiban Perusahaan",
+        "body": "1. Perusahaan berhak memberi tugas dan arahan yang sesuai dengan jabatan Karyawan.\n2. Perusahaan wajib membayar gaji tepat waktu.\n3. Perusahaan wajib menyediakan tempat dan peralatan kerja yang layak.",
+        "optional": false
+      },
+      {
+        "heading": "Ketentuan Khusus Cabang",
+        "body": "{{info_cabang}}",
+        "optional": true
+      },
+      {
+        "heading": "Ketentuan Tambahan",
+        "body": "{{ketentuan_tambahan}}",
+        "optional": true
+      },
+      {
+        "heading": "Pengunduran Diri",
+        "body": "1. Karyawan yang ingin mengundurkan diri atau berhenti bekerja wajib memberi tahu Perusahaan secara tertulis paling lambat 1 (satu) bulan sebelum hari kerja terakhirnya.\n2. Bila Karyawan berhenti tanpa pemberitahuan sebagaimana disebut di atas, sisa gaji yang belum dibayarkan hanya diberikan sebesar 50% (lima puluh persen). Selebihnya menjadi kompensasi bagi Perusahaan.",
+        "optional": false
+      },
+      {
+        "heading": "Berakhirnya Perjanjian",
+        "body": "1. Pihak yang ingin mengakhiri perjanjian ini memberi tahu pihak lain secara tertulis paling lambat 1 (satu) bulan sebelumnya.\n2. Pada hari terakhir, Karyawan mengembalikan semua barang milik Perusahaan.",
+        "optional": false
+      },
+      {
+        "heading": "Perubahan dan Penyelesaian Masalah",
+        "body": "1. Perubahan isi perjanjian ini hanya berlaku bila disetujui kedua pihak secara tertulis.\n2. Bila ada perbedaan pendapat, kedua pihak menyelesaikannya lebih dulu dengan musyawarah.",
+        "optional": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+# Not needed by the portal on Vercel (the API is uploaded to cPanel separately).
+cpanel-api
+docs
+tests
+test-results
+.clerk
+*.tsbuildinfo
+dist
+scripts

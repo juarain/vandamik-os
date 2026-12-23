@@ -1,0 +1,41 @@
+# Rahasia: tidak pernah masuk Git (contohnya: .env.example)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependensi dan hasil build
+node_modules/
+.next/
+.vercel/
+dist/
+*.tsbuildinfo
+
+# Data saat aplikasi berjalan
+**/storage/cache/*
+**/storage/logs/*
+**/storage/ratelimit/*
+**/storage/uploads/*
+**/storage/backups/
+POS/public/uploads/products/*
+!.gitkeep
+
+# Hasil tes dan cadangan database
+test-results/
+e2e-shots/
+*.sql.gz
+*.log
+
+# Catatan internal: memuat nama akun, host, dan user database server.
+# Repo ini publik, jadi file-file ini hanya disimpan di komputer.
+/LAPORAN-*.md
+DEPLOY-CPANEL.md
+/Portal Login/docs/DEPLOY-CPANEL-PORTAL.md
+/Portal Login/docs/MIGRASI-CPANEL.md
+/Portal Login/docs/LOGIN-DAN-SESI.md
+/POS/docs/HASIL-PENGUJIAN.md
+
+# Sistem
+.DS_Store
+Thumbs.db

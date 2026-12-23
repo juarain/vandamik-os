@@ -1,0 +1,60 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files — secrets never go to Git; the templates do
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Clerk keyless mode (temporary development keys)
+.clerk/
+
+# PHP API (cPanel): secrets and runtime data
+cpanel-api/.env
+cpanel-api/storage/cache/*
+cpanel-api/storage/ratelimit/*
+cpanel-api/storage/logs/*
+!cpanel-api/storage/**/.gitkeep
+
+# local test output
+/test-results/
+
+.vercel
+
+# packaged API zip (npm run package:api)
+/dist/

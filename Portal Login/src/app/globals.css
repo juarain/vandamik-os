@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+/*
+ * Van Damik OS design tokens.
+ * brand        = exact logo colour (#F93903) for accents, icons and focus rings.
+ * brand-600/700 = slightly deeper shades for buttons and links, so white or
+ *                 body text on them meets WCAG AA contrast (≥ 4.5:1).
+ */
+@theme {
+  --color-brand: #f93903;
+  --color-brand-50: #fff4ef;
+  --color-brand-100: #ffe4d8;
+  --color-brand-200: #ffc7b0;
+  --color-brand-600: #e03302;
+  --color-brand-700: #c22c02;
+  --color-brand-800: #9a2302;
+
+  --color-ink: #1f2328;
+  --color-ink-muted: #565c66;
+  --color-ink-subtle: #7d838d;
+  --color-canvas: #faf9f7;
+  --color-surface: #ffffff;
+  --color-line: #e8e5e0;
+  --color-line-strong: #d6d2cb;
+
+  --color-success: #15803d;
+  --color-success-50: #ecfdf3;
+  --color-warning: #a15c07;
+  --color-warning-50: #fff8eb;
+  --color-danger: #c81e1e;
+  --color-danger-50: #fef2f2;
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-card: 0 1px 2px rgb(31 35 40 / 0.05), 0 1px 0 rgb(31 35 40 / 0.02);
+  --shadow-pop: 0 10px 30px -12px rgb(31 35 40 / 0.25), 0 2px 6px rgb(31 35 40 / 0.06);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* 16px inputs stop iOS Safari from zooming in on focus. */
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--color-brand-100);
+  }
+
+  dialog::backdrop {
+    background: rgb(31 35 40 / 0.4);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

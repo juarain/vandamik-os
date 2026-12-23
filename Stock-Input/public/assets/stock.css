@@ -1,0 +1,57 @@
+/* VAN DAMIK STOCK INPUT — big targets and few words: used standing up, with one hand. */
+
+/* Home: one button per job */
+.tile { display: flex; align-items: center; gap: 14px; padding: 16px 14px; min-height: 84px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; color: var(--ink); text-decoration: none; box-shadow: var(--shadow-card); }
+.tile:hover { border-color: var(--line-strong); text-decoration: none; }
+.tile:active { background: var(--surface-2); }
+.tile .dot { width: 50px; height: 50px; border-radius: 14px; display: grid; place-items: center; flex: none; background: var(--brand-50); color: var(--brand-700); }
+.tile .dot .icon { width: 26px; height: 26px; }
+.tile b { display: block; font-size: 17px; font-weight: 800; }
+.tile small { display: block; color: var(--ink-muted); font-size: 13.5px; line-height: 1.35; }
+.tile .n { min-width: 30px; height: 30px; padding: 0 9px; border-radius: 999px; background: var(--brand-600); color: #fff; font-weight: 800; display: grid; place-items: center; flex: none; }
+.tile .chev { color: var(--line-strong); width: 18px; height: 18px; flex: none; }
+.tile.hot { border-color: var(--brand-200); background: var(--brand-50); }
+.tile.hot .dot { background: var(--surface); }
+.list-item > .dot { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; flex: none; background: var(--brand-50); color: var(--brand-700); }
+
+/* One item to check or count */
+.line { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--line-strong); border-radius: 14px; box-shadow: var(--shadow-card); }
+.line.good { border-left-color: var(--success); }
+.line.bad { border-left-color: #f59e0b; }
+.line.missing, .need { border-color: var(--danger); box-shadow: 0 0 0 3px var(--danger-50); }
+.line .nm { font-size: 16px; font-weight: 750; overflow-wrap: anywhere; }
+.line .want { display: block; color: var(--ink-muted); }
+.line .want b { color: var(--ink); font-size: 16px; }
+.line .st { width: 26px; height: 26px; color: #d97706; flex: none; }
+.line.good .st { color: var(--success); }
+.line .found { font-weight: 700; color: #92400e; }
+.line.good .found { color: var(--success); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.two .btn { min-height: 50px; padding: 0 8px; }
+.ok-mark { display: inline-flex; align-items: center; gap: 4px; color: var(--success); font-size: 13px; font-weight: 700; white-space: nowrap; }
+.count-in { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+.count-in .btn { min-height: 54px; }
+.input-group.big .input { min-height: 54px; font-size: 22px; font-weight: 800; }
+.input-group.big .addon { font-size: 15px; font-weight: 700; }
+.cmp { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; font-size: 12.5px; color: var(--ink-muted); }
+.cmp b { display: block; color: var(--ink); font-size: 15.5px; overflow-wrap: anywhere; }
+.ask { margin: 0; font-size: 15px; }
+
+/* Big choices instead of small radio buttons */
+.opts { display: grid; gap: 8px; }
+.opts.two-col { grid-template-columns: 1fr 1fr; }
+.opt { display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 8px 12px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.opt .icon { width: 22px; height: 22px; flex: none; color: var(--ink-subtle); }
+.opt b { display: block; }
+.opt small { display: block; color: var(--ink-muted); font-size: 12.5px; line-height: 1.3; }
+.opt.on { border-color: var(--brand-600); background: var(--brand-50); }
+.opt.on .icon { color: var(--brand-700); }
+.pick { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 54px; padding: 0 14px; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--surface); font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.pick .chev { width: 18px; height: 18px; color: var(--line-strong); }
+.tick { width: 22px; height: 22px; accent-color: var(--brand-600); flex: none; }
+
+.line > .badge { align-self: flex-start; }
+.line.off { opacity: .72; }
+.line.off .nm { text-decoration: line-through; }
+/* Amount with a unit to choose (goods that are not in Inventory) */
+.qty-unit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }

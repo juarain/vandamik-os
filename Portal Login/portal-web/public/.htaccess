@@ -1,0 +1,54 @@
+# VAN DAMIK OS PORTAL (cPanel edition) — Apache / LiteSpeed
+
+DirectoryIndex index.php
+Options -Indexes -MultiViews
+
+<IfModule mod_authz_core.c>
+    Require all granted
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Keep the Authorization header (some PHP setups drop it otherwise).
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Never serve hidden files or the API pointer.
+    RewriteRule (^|/)\.(?!well-known/) - [F,L]
+    RewriteRule ^api-root\.php$ - [F,L]
+
+    # Force HTTPS (Clerk sessions require it).
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+    RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+    # Portal API on the same domain.
+    RewriteRule ^v1(/.*)?$ api.php [L,QSA]
+
+    # Everything else that is not a real file → app shell (/masuk, /dashboard, /buka/pos …).
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+    Header always unset X-Powered-By
+    # The account-wide public_html/.htaccess allows any origin (CORS "*"). Van Damik apps only talk
+    # to their own origin, so drop those headers here.
+    Header always unset Access-Control-Allow-Origin
+    Header always unset Access-Control-Allow-Methods
+    Header always unset Access-Control-Allow-Headers
+    <FilesMatch "\.(js|css)$">
+        Header set Cache-Control "no-cache"
+    </FilesMatch>
+    <FilesMatch "\.(png|webp|svg|ico)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_mime.c>
+    AddType text/javascript .js
+</IfModule>

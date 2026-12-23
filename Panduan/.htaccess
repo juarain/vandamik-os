@@ -1,0 +1,12 @@
+# Safety net: this folder holds code, .env and storage. It must never be
+# reachable from a browser. Only the "public" folder should be the web root.
+# If someone uploads the whole folder into public_html by mistake, these
+# rules still block everything except public/.
+
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order deny,allow
+    Deny from all
+</IfModule>

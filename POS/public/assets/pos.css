@@ -1,0 +1,160 @@
+/* =====================================================================
+ * VAN DAMIK POS — cashier (touchscreen) styles, on top of app.css.
+ * Built for an all-in-one touchscreen without mouse or physical keyboard:
+ * every touch target is at least 48px, primary actions 56–64px.
+ * ===================================================================== */
+.kasir { height: 100vh; height: 100dvh; display: flex; flex-direction: column; background: var(--canvas); overflow: hidden; -webkit-user-select: none; user-select: none; }
+.kasir-top { flex: none; display: flex; align-items: center; gap: 8px; padding: 8px 12px; background: var(--surface); border-bottom: 1px solid var(--line); min-height: 64px; }
+.kasir-top .logo { width: 44px; height: 44px; border-radius: 22%; flex: none; }
+.kasir-top .who { line-height: 1.2; min-width: 0; }
+.kasir-top .who b { display: block; font-size: 15px; }
+.kasir-top .who span { display: block; font-size: 12.5px; color: var(--ink-subtle); }
+.kasir-top .who b, .kasir-top .who span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kasir-top .btn { min-height: 48px; }
+.kasir-top .pill { position: relative; }
+.kasir-top .pill .dot { position: absolute; top: 3px; right: 3px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px; background: var(--danger); color: #fff; font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+@media (max-width: 640px) { .kasir-top .btn .lbl { display: none; } .kasir-top .btn { padding: 0 12px; } }
+.kasir-body { flex: 1 1 auto; min-height: 0; display: flex; }
+.kasir-menu { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; }
+.kasir-tools { flex: none; padding: 10px 12px 6px; display: flex; flex-direction: column; gap: 8px; }
+.kasir-tools .chips { gap: 6px; }
+.kasir-tools .chips .chip { min-height: 44px; padding: 0 16px; font-size: 14.5px; }
+.kasir-search { display: flex; gap: 8px; }
+.fake-input { flex: 1; min-height: 48px; display: flex; align-items: center; gap: 10px; padding: 0 14px; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--surface); color: var(--ink-subtle); font-size: 16px; cursor: pointer; text-align: left; width: 100%; }
+.fake-input.has { color: var(--ink); }
+.fake-input .icon { width: 20px; height: 20px; flex: none; }
+/* Product cards: every card in the grid has the same width and height at each screen size. The picture area
+   has one fixed ratio, the name always takes two lines of room, the price sits on one line at the same place,
+   and the out-of-stock reason lies on the picture, so "Habis" never pushes a card out of line. */
+.product-grid { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 6px 12px 100px; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); grid-auto-rows: max-content; gap: 10px; align-content: start; }
+@media (min-width: 600px) { .product-grid { grid-template-columns: repeat(auto-fill, minmax(156px, 1fr)); gap: 12px; } }
+@media (min-width: 1280px) { .product-grid { grid-template-columns: repeat(auto-fill, minmax(172px, 1fr)); } }
+.pcard { position: relative; display: flex; flex-direction: column; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; cursor: pointer; padding: 0; min-width: 0; box-shadow: var(--shadow-card); transition: transform .06s, border-color .12s; color: inherit; }
+.pcard:active { transform: scale(.97); }
+.pcard .ph { position: relative; flex: none; aspect-ratio: 4 / 3; width: 100%; background: var(--brand-50); display: flex; align-items: center; justify-content: center; color: var(--brand-700); font-size: 34px; font-weight: 800; overflow: hidden; }
+.pcard .ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pcard .info { padding: 9px 11px 11px; display: flex; flex-direction: column; gap: 4px; flex: none; }
+.pcard .name { font-weight: 700; font-size: 15px; line-height: 1.25; height: 2.5em; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pcard .price { font-weight: 800; color: var(--brand-800); font-size: 15px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+@media (max-width: 380px) { .pcard .name, .pcard .price { font-size: 14px; } }
+.kasir-tools .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -12px; padding: 0 12px 2px; scroll-padding-inline: 12px; }
+.kasir-tools .chips::-webkit-scrollbar { display: none; }
+.kasir-tools .search .input, .kasir-search .btn { min-height: 48px; }
+.pcard .price small { font-weight: 600; color: var(--ink-subtle); font-size: 12px; }
+.pcard .tag { position: absolute; top: 8px; left: 8px; }
+.pcard.soldout { opacity: .55; cursor: not-allowed; }
+.pcard .incart { position: absolute; top: 8px; right: 8px; min-width: 30px; height: 30px; border-radius: 15px; background: var(--brand-600); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; padding: 0 8px; box-shadow: var(--shadow-pop); }
+
+.cart-panel { flex: none; width: 400px; display: none; flex-direction: column; background: var(--surface); border-left: 1px solid var(--line); min-height: 0; }
+@media (min-width: 900px) { .cart-panel { display: flex; } .cart-fab { display: none !important; } .product-grid { padding-bottom: 16px; } }
+@media (min-width: 900px) and (max-width: 1100px) { .cart-panel { width: 340px; } }
+.cart-head { padding: 10px 14px; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 60px; }
+.cart-lines { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 4px 10px; }
+.cart-line { padding: 10px 4px; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
+.cart-line.bad { background: var(--danger-50); border-radius: 10px; }
+.cart-line .top { display: flex; gap: 8px; align-items: flex-start; }
+.cart-line .nm { font-weight: 700; flex: 1; min-width: 0; line-height: 1.3; }
+.cart-line .opt { color: var(--ink-muted); font-size: 13.5px; line-height: 1.4; }
+.cart-line .bottom { display: flex; align-items: center; gap: 8px; }
+.stepper { display: inline-flex; align-items: center; border: 1px solid var(--line-strong); border-radius: 12px; overflow: hidden; background: var(--surface); flex: none; }
+.stepper button { width: 48px; height: 48px; border: 0; background: transparent; font-size: 22px; font-weight: 700; cursor: pointer; color: var(--ink); display: flex; align-items: center; justify-content: center; }
+.stepper button:active { background: var(--surface-2); }
+.stepper button:disabled { color: var(--line-strong); cursor: not-allowed; }
+.stepper .val { min-width: 52px; height: 48px; padding: 0 6px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 18px; border-left: 1px solid var(--line); border-right: 1px solid var(--line); background: var(--surface-2); cursor: pointer; font-variant-numeric: tabular-nums; }
+.cart-foot { flex: none; padding: 10px 14px 12px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
+/* Order type: three big, always-visible choices right above the total. */
+.order-type { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-bottom: 2px; }
+.order-type button { min-height: 46px; border-radius: 12px; border: 2px solid var(--line-strong); background: var(--surface); font-weight: 750; font-size: 14px; color: var(--ink-muted); cursor: pointer; padding: 0 4px; line-height: 1.15; }
+.order-type button.on { border-color: var(--brand-600); background: var(--brand-50); color: var(--brand-800); }
+/* Payment method choice: tiles that wrap (any number of methods, no sideways scrolling). */
+.method-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; }
+.method-grid .method { min-height: 54px; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 6px 10px; border-radius: 12px; border: 2px solid var(--line-strong); background: var(--surface); font-weight: 750; font-size: 15px; color: var(--ink); cursor: pointer; line-height: 1.2; text-align: center; overflow-wrap: anywhere; }
+.method-grid .method .icon { width: 20px; height: 20px; flex: none; }
+.method-grid .method.on { border-color: var(--brand-600); background: var(--brand-50); color: var(--brand-800); }
+.cart-foot .tot { display: flex; justify-content: space-between; font-size: 14px; color: var(--ink-muted); }
+.cart-foot .grand { display: flex; justify-content: space-between; align-items: baseline; font-size: 15px; font-weight: 700; }
+.cart-foot .grand b { font-size: 26px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.btn-pay { min-height: 64px; font-size: 19px; border-radius: 16px; }
+.cart-fab { position: fixed; left: 12px; right: 12px; bottom: calc(12px + var(--safe-b)); z-index: 25; display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 0 18px; border-radius: 16px; border: 0; background: var(--brand-600); color: #fff; box-shadow: var(--shadow-pop); font-weight: 800; font-size: 17px; cursor: pointer; }
+.cart-fab .count { min-width: 34px; height: 34px; border-radius: 17px; background: rgb(255 255 255 / .22); display: flex; align-items: center; justify-content: center; padding: 0 8px; }
+
+/* option tiles: variants and add-ons */
+.opt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+.opt-tile { position: relative; min-height: 64px; padding: 10px 12px; border: 2px solid var(--line-strong); border-radius: 14px; background: var(--surface); text-align: left; cursor: pointer; display: flex; flex-direction: column; justify-content: center; gap: 2px; color: inherit; }
+.opt-tile b { font-size: 15px; line-height: 1.25; padding-right: 16px; }
+.opt-tile span { font-size: 13.5px; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+.opt-tile.on { border-color: var(--brand-600); background: var(--brand-50); }
+.opt-tile.on::after { content: "\2713"; position: absolute; top: 6px; right: 9px; color: var(--brand-700); font-weight: 900; }
+.opt-tile:disabled { opacity: .45; cursor: not-allowed; }
+.addon-qty { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; }
+.group-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 4px 0 8px; }
+.group-head b { font-size: 16px; }
+.group-head span { font-size: 13px; color: var(--ink-subtle); }
+.group-head .req { color: var(--danger); font-weight: 700; }
+
+/* numeric keypad and on-screen text keyboard */
+.keypad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.keypad button { min-height: 60px; border-radius: 14px; border: 1px solid var(--line-strong); background: var(--surface); font-size: 24px; font-weight: 750; cursor: pointer; font-variant-numeric: tabular-nums; color: var(--ink); display: flex; align-items: center; justify-content: center; }
+.keypad button:active { background: var(--surface-2); transform: scale(.97); }
+.keypad .fn { background: var(--surface-2); font-size: 17px; }
+.keypad .ok { background: var(--brand-600); border-color: var(--brand-600); color: #fff; font-size: 18px; }
+.keypad-display { min-height: 64px; display: flex; align-items: center; justify-content: flex-end; padding: 0 16px; border-radius: 14px; background: var(--surface-2); font-size: 32px; font-weight: 800; font-variant-numeric: tabular-nums; overflow: hidden; }
+.keypad-display small { font-size: 18px; color: var(--ink-subtle); margin-right: 6px; font-weight: 700; }
+.vkb-wrap { position: fixed; inset: 0; z-index: 95; display: flex; flex-direction: column; justify-content: flex-end; background: rgb(31 35 40 / .25); }
+.vkb { background: #e9e6e1; border-top: 1px solid var(--line-strong); padding: 10px 6px calc(10px + var(--safe-b)); box-shadow: 0 -8px 24px rgb(0 0 0 / .12); }
+.vkb .row-k { display: flex; justify-content: center; gap: 6px; margin-bottom: 6px; }
+.vkb button { flex: 1 1 0; max-width: 76px; min-height: 54px; border-radius: 10px; border: 0; background: #fff; font-size: 19px; font-weight: 650; box-shadow: 0 1px 0 rgb(0 0 0 / .18); cursor: pointer; color: var(--ink); }
+.vkb button:active { background: var(--surface-2); }
+.vkb .wide { max-width: 150px; flex-grow: 1.6; font-size: 15px; background: #d8d4ce; }
+.vkb .space { max-width: 440px; flex-grow: 6; }
+.vkb .done { background: var(--brand-600); color: #fff; }
+.vkb-preview { max-width: 760px; margin: 0 auto 8px; min-height: 52px; display: flex; align-items: center; gap: 8px; padding: 0 14px; background: #fff; border-radius: 12px; font-size: 18px; border: 2px solid var(--brand); }
+.vkb-preview .lbl { color: var(--ink-subtle); font-size: 13px; font-weight: 700; white-space: nowrap; }
+.vkb-preview .txt { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.vkb-preview .caret { display: inline-block; width: 2px; height: 22px; background: var(--brand); vertical-align: middle; animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* payment */
+.pay-amount { text-align: center; padding: 4px 0; }
+.pay-amount .lbl { color: var(--ink-subtle); font-weight: 650; font-size: 14px; }
+.pay-amount .val { font-size: 40px; font-weight: 850; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.quick { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 8px; }
+.quick button { min-height: 52px; border-radius: 12px; border: 1px solid var(--line-strong); background: var(--surface); font-weight: 750; font-size: 16px; cursor: pointer; font-variant-numeric: tabular-nums; color: var(--ink); }
+.quick button.exact { border-color: var(--brand-600); color: var(--brand-800); background: var(--brand-50); }
+.change-box { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-radius: 14px; background: var(--success-50); color: var(--success); font-weight: 800; font-size: 17px; }
+.change-box.short { background: var(--danger-50); color: var(--danger); }
+.change-box b { font-size: 26px; font-variant-numeric: tabular-nums; }
+.pay-split { display: grid; gap: 14px; }
+@media (min-width: 720px) { .pay-split { grid-template-columns: 1fr 1fr; align-items: start; } }
+.qris-box { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+.qris-box img { width: min(320px, 78vw); height: auto; border-radius: 12px; border: 1px solid var(--line); background: #fff; }
+.qris-box .amount { font-size: 36px; font-weight: 850; font-variant-numeric: tabular-nums; }
+.countdown { font-weight: 800; font-variant-numeric: tabular-nums; }
+.success-mark { width: 76px; height: 76px; border-radius: 50%; background: var(--success-50); color: var(--success); display: flex; align-items: center; justify-content: center; margin: 0 auto; }
+.success-mark .icon { width: 42px; height: 42px; }
+.shortage { border: 2px solid var(--danger); background: var(--danger-50); color: #8f1414; border-radius: 14px; padding: 12px 14px; font-weight: 650; font-size: 14.5px; overflow-wrap: anywhere; }
+.shortage ul { margin: 6px 0 0; padding-left: 18px; font-weight: 600; }
+.shortage li + li { margin-top: 3px; }
+/* Why an item is sold out (product card, variant / add-on tile). */
+.pcard .why { position: absolute; left: 0; right: 0; bottom: 0; padding: 5px 9px; background: rgba(255, 255, 255, .92); font-size: 12px; font-weight: 700; color: var(--danger); line-height: 1.25; text-align: left;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.opt-tile .why { font-size: 12px; font-weight: 650; color: var(--danger); line-height: 1.25; }
+.short-item { display: flex; flex-direction: column; gap: 2px; font-size: 16px; }
+.short-row { min-height: 44px; }
+.pcard.sk { cursor: default; box-shadow: none; }
+.pcard.sk .ph { background: var(--surface-2); }
+/* Receipt preview in Pengaturan: a paper strip with the real print layout inside. */
+.receipt-edit { display: grid; gap: 16px; }
+@media (min-width: 860px) { .receipt-edit { grid-template-columns: minmax(0, 1fr) auto; align-items: start; } .receipt-preview { position: sticky; top: 16px; } }
+.receipt-preview { background: var(--surface-2); border-radius: 16px; padding: 12px 12px 18px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.receipt-preview .paper { background: #fff; box-shadow: 0 2px 10px rgb(0 0 0 / .14); border-radius: 2px; max-width: 100%; overflow: hidden; }
+.receipt-preview iframe { display: block; border: 0; background: #fff; pointer-events: none; }
+/* Cash entry: category choices as big tiles that wrap (no sideways scrolling). */
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+.cat-grid .cat { min-height: 52px; padding: 8px 12px; border-radius: 12px; border: 2px solid var(--line-strong); background: var(--surface); font-weight: 700; font-size: 14.5px; color: var(--ink); cursor: pointer; text-align: center; line-height: 1.2; overflow-wrap: anywhere; }
+.cat-grid .cat.on { border-color: var(--brand-600); background: var(--brand-50); color: var(--brand-800); }
+.full-overlay { position: fixed; inset: 0; z-index: 70; background: rgb(31 35 40 / .55); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.full-overlay > .card { width: 100%; max-width: 460px; max-height: calc(100dvh - 32px); overflow-y: auto; }
+.print-frame { position: fixed; width: 0; height: 0; border: 0; right: 0; bottom: 0; visibility: hidden; }
+/* the sheet already has the title "Keranjang" */
+.sheet .in-sheet-hide { display: none; }

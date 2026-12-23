@@ -1,0 +1,61 @@
+# VAN DAMIK KARYAWAN — Apache / LiteSpeed (cPanel)
+# This "public" folder is the ONLY folder that may be the document root.
+
+DirectoryIndex index.php
+Options -Indexes -MultiViews
+
+# The parent folder denies all web access (../.htaccess); this folder is the public part.
+<IfModule mod_authz_core.c>
+    Require all granted
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Keep the Authorization header (some PHP setups drop it otherwise).
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Never serve hidden files (.env, .git) or the app-root pointer.
+    RewriteRule (^|/)\.(?!well-known/) - [F,L]
+    RewriteRule ^app-root\.php$ - [F,L]
+    # cPanel may generate php.ini here (MultiPHP INI Editor): never serve it.
+    RewriteRule ^php\.ini$ - [F,L]
+
+    # Force HTTPS (the session cookie is only sent over HTTPS).
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+    RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+    # API
+    RewriteRule ^api(/.*)?$ api.php [L,QSA]
+    # API through the Vercel frontend proxy (/_vp/<PROXY_SECRET>/api/...); the app checks the secret.
+    RewriteRule ^_vp/[A-Za-z0-9_-]+/api(/.*)?$ api.php [L,QSA]
+
+    # Everything else that is not a real file → app shell (hash-based routes).
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+    Header always unset X-Powered-By
+    # The account-wide public_html/.htaccess allows any origin (CORS "*"). Van Damik apps only talk
+    # to their own origin, so drop those headers here.
+    Header always unset Access-Control-Allow-Origin
+    Header always unset Access-Control-Allow-Methods
+    Header always unset Access-Control-Allow-Headers
+    <FilesMatch "\.(js|mjs|css)$">
+        Header set Cache-Control "no-cache"
+    </FilesMatch>
+    <FilesMatch "\.(png|jpe?g|webp|svg|ico|woff2?)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_mime.c>
+    AddType text/javascript .js .mjs
+</IfModule>
